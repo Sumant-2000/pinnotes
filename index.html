@@ -3,8 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pinnotes</title>
-  <meta name="description" content="A simple, fast way to capture and pin your notes." />
+  <!-- Replace the content value below with your Google Search Console verification token -->
+  <meta name="google-site-verification" content="PASTE_YOUR_SEARCH_CONSOLE_TOKEN_HERE" />
+  <title>Pinnotes — Simple Notes Synced with Google Drive</title>
+  <meta name="description" content="Pinnotes is a lightweight note-taking app that lets you capture, pin, and sync your notes directly to your own Google Drive." />
   <style>
     :root {
       --bg: #ffffff;
@@ -58,18 +60,18 @@
     nav a:hover { color: var(--text); }
 
     .hero {
-      padding: 72px 0 56px;
+      padding: 72px 0 48px;
       text-align: center;
     }
 
     .hero h1 {
-      font-size: 2.4rem;
+      font-size: 2.3rem;
       line-height: 1.2;
       margin-bottom: 16px;
     }
 
     .hero p {
-      max-width: 560px;
+      max-width: 600px;
       margin: 0 auto 28px;
       color: var(--muted);
       font-size: 1.05rem;
@@ -88,7 +90,7 @@
     .btn:hover { opacity: 0.92; }
 
     .features {
-      padding: 40px 0 64px;
+      padding: 32px 0 48px;
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
       gap: 20px;
@@ -107,6 +109,24 @@
     }
 
     .card p {
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+
+    .drive-info {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 24px;
+      margin-bottom: 56px;
+    }
+
+    .drive-info h2 {
+      font-size: 1.15rem;
+      margin-bottom: 8px;
+    }
+
+    .drive-info p {
       color: var(--muted);
       font-size: 0.95rem;
     }
@@ -137,10 +157,11 @@
 <body>
   <header>
     <div class="container">
-      <a class="brand" href="#">Pinnotes</a>
+      <a class="brand" href="./index.html">Pinnotes</a>
       <nav>
         <a href="#features">Features</a>
-        <a href="#contact">Contact</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms</a>
       </nav>
     </div>
   </header>
@@ -148,23 +169,30 @@
   <main class="container">
     <section class="hero">
       <h1>Keep important notes right where you need them.</h1>
-      <p>Pinnotes is a lightweight, distraction-free space to capture, pin, and organize your everyday ideas.</p>
-      <a class="btn" href="#contact">Get Started</a>
+      <p>Pinnotes is a lightweight, distraction-free workspace to capture, pin, and sync your everyday notes securely using your own Google Drive.</p>
+      <a class="btn" href="#google-drive">How It Works</a>
     </section>
 
     <section id="features" class="features">
       <div class="card">
         <h2>Fast Capture</h2>
-        <p>Write down thoughts in seconds without clutter or unnecessary setup.</p>
+        <p>Write down ideas and checklists in seconds without clutter or complex setup.</p>
       </div>
       <div class="card">
         <h2>Easy Organization</h2>
-        <p>Pin priority items to the top so key details stay within reach.</p>
+        <p>Pin priority notes to the top so important details stay within quick reach.</p>
       </div>
       <div class="card">
-        <h2>Simple &amp; Clean</h2>
-        <p>Focused design built to stay out of your way while you work.</p>
+        <h2>Google Drive Sync</h2>
+        <p>Save and access your notes directly in your personal Google Drive so your data stays under your control.</p>
       </div>
+    </section>
+
+    <section id="google-drive" class="drive-info">
+      <h2>How Pinnotes Uses Google Drive</h2>
+      <p>
+        When you connect your Google account, Pinnotes uses the Google Drive API solely to create, read, update, and sync your note files in your own Google Drive. We do not store your notes on third-party servers, sell your data, or use your data for advertising. Read our full <a href="./privacy.html">Privacy Policy</a> for details.
+      </p>
     </section>
   </main>
 
@@ -172,8 +200,9 @@
     <div class="container">
       <span>&copy; 2026 Pinnotes</span>
       <div>
-        <a href="mailto:your-email@example.com">Contact</a>
+        <a href="mailto:sumantkumarsahu2000@gmail.com">Contact</a>
         <a href="./privacy.html">Privacy Policy</a>
+        <a href="./terms.html">Terms of Service</a>
       </div>
     </div>
   </footer>
